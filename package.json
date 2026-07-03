@@ -1,0 +1,14 @@
+{
+  "name": "actual-lab08-integration-errors",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ejercicio 02 - pruebas de integración de errores contra funciones reales de Actual Budget.",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  }
+}
